@@ -66,3 +66,12 @@ OCR/ASR 识别中常见的错误及正确写法。
 | 麦os / maos | macOS |
 | 部足 | 部署 |
 | 灵贯性 | 连贯性 |
+
+## 补充订正（2026-03-17）
+
+| 错误识别 | 正确写法 |
+|----------|----------|
+| vibreint / vibre design | Variant / Vibe Design |
+| cloud for safari | Claude for Safari |
+| 剃灵级 | T0 级 |
+| remax / remk | Remix |
